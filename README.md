@@ -24,6 +24,14 @@ The system cleans noisy resume text, converts text to vectors using TF-IDF, and 
 ## System Architecture
 User → Streamlit Dashboard → TF-IDF + Cosine Similarity → Ranked Resumes
 
+## App Input
+- Upload: UpdatedResumeDataSet.csv
+- Paste: Job Description text (Data Scientist or any role)
+
+## Output
+- Ranked resumes by match score (%)
+- Top K matching candidates displayed in the UI
+
 ## How to Run Locally
 
 ### Install dependencies
@@ -33,14 +41,7 @@ pip install -r requirements.txt
 ## Run the app
 streamlit run app.py
 
-## App Input
-- Upload: UpdatedResumeDataSet.csv
-- Paste: Job Description text (Data Scientist or any role)
-
-## Output
-- Ranked resumes by match score (%)
-- Top K matching candidates displayed in the UI
-
+```
 Author
 
 Adam
