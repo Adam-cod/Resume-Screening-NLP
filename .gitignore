@@ -1,0 +1,18 @@
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+env/
+venv/
+.anaconda/
+
+# Data files (raw or processed)
+data/*.csv
+data/**/*.csv
+
+# OS / editor files
+.DS_Store

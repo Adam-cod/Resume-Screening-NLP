@@ -1,0 +1,5 @@
+We are hiring a Data Scientist with strong skills in Python, SQL, statistics, and machine learning.
+The candidate should be comfortable with data cleaning, exploratory data analysis (EDA), feature engineering,
+model training, and model evaluation. Experience with pandas, numpy, scikit-learn, and data visualization
+using matplotlib or seaborn is important. Familiarity with classification, regression, clustering,
+and tools like XGBoost is a plus. Ability to communicate insights clearly and work with large datasets.
